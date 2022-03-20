@@ -9,4 +9,4 @@ Wij hebben als eerste inspiratie gezocht op het internet. We kwamen uiteindelijk
 ## Schetsen Boudewijn:
 ## Schetsen Emona:
 ## Schetsen Shauri:
-![](https://github.com/boudewijnbout/keep-users-in-control-chippr.dev/blob/58a48fef46f5538f4059dd56ec548c453198ebdb/docs/IMG_8437.HEIC)
+
