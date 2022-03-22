@@ -1,0 +1,3 @@
+Het testen door de door ons geschreven code van de website ging eigenlijk al automatisch tijdens het bouwen van de website. Wij hebben alleen tijdens het bouwen van de diverse pagina's gebruikt gemaakt van de BUFOL methode bij het schrijven van code. Hierdoor begonnen wij met slechte classnames en comments, maar dit hebben wij in de uiteindelijke productie code veranderd naar goede classnames en goede comments.
+
+BUFOL = Build First Optimize Later.
