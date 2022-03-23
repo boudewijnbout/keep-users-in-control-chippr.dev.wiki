@@ -15,4 +15,4 @@
 
 * [🖥 Code](https://github.com/boudewijnbout/keep-users-in-control-chippr.dev)
 * [⚠️ Issues](https://github.com/boudewijnbout/keep-users-in-control-chippr.dev/issues)
-* [🌐 Live site](https://boudewijnbout.github.io/the-startup-chipper.dev/)
+* [🌐 Live site](https://boudewijnbout.github.io/keep-users-in-control-chippr.dev/)
