@@ -11,5 +11,9 @@ Wij hebben als eerste inspiratie gezocht op het internet. De schetsen die we ern
 ![schets boudewijn](https://github.com/boudewijnbout/keep-users-in-control-chippr.dev/blob/main/Wiki/Schermafbeelding%202022-03-23%20om%2013.37.06.png)
 ## Schetsen Emona:
 ![schets emona](https://github.com/boudewijnbout/keep-users-in-control-chippr.dev/blob/main/Wiki/Schermafbeelding%202022-03-11%20om%2009.57.24.png)
+![schets emona](https://github.com/boudewijnbout/keep-users-in-control-chippr.dev/blob/main/Wiki/Schermafbeelding%202022-03-23%20om%2013.42.55.png)
+![schets emona](https://github.com/boudewijnbout/keep-users-in-control-chippr.dev/blob/main/Wiki/Schermafbeelding%202022-03-23%20om%2013.45.54.png)
+![schets emona](https://github.com/boudewijnbout/keep-users-in-control-chippr.dev/blob/main/Wiki/Schermafbeelding%202022-03-23%20om%2013.48.00.png)
+
 ## Schetsen Shauri:
 
