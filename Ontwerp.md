@@ -20,7 +20,9 @@ Wij hebben als eerste inspiratie gezocht op het internet. De schetsen die we ern
 
 ### Activity Diagram (CRUD Formulier)
 
+<img width="700" src="https://github.com/boudewijnbout/keep-users-in-control-chippr.dev/blob/main/assets/images/IMG_0026.jpg">
 
+<img width="700" src="https://github.com/boudewijnbout/keep-users-in-control-chippr.dev/blob/main/assets/images/IMG_0027.jpg">
 
 </details>
 
